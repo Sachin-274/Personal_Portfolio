@@ -38,7 +38,7 @@ if (percentageCanvas) new Chart(percentageCanvas, {
   data: {
     labels: ["10th SSC", "12th HSC", "BSc"],
     datasets: [{ label: "Percentage", data: [83.6,57.83,64.29],
-      backgroundColor: ["#7257b5", "#c2416b", "#e8865f"], borderRadius: 8, maxBarThickness: 58 }]
+      backgroundColor: ["#231995", "#e82c6b", "#af471e"], borderRadius: 8, maxBarThickness: 58 }]
   },
   options: { responsive: true, maintainAspectRatio: true, plugins: { legend: { display: false } },
     scales: { y: { beginAtZero: true, max: 100, grid: { color: chartGrid } }, x: { grid: { display: false } } } }
@@ -48,7 +48,7 @@ const cgpaCanvas = document.getElementById("cgpaChart");
 if (cgpaCanvas) new Chart(cgpaCanvas, {
   type: "bar",
   data: { labels: ["MCA Semester 1", "MCA Semester 2"], datasets: [{ label: "CGPA", data: [7.55, 8.17],
-    backgroundColor: ["#7257b5", "#c2416b"], borderRadius: 8, maxBarThickness: 65 }] },
+    backgroundColor: ["#48289a", "#b82858"], borderRadius: 8, maxBarThickness: 65 }] },
   options: { responsive: true, scales: { y: { beginAtZero: true, max: 10, grid: { color: chartGrid } }, x: { grid: { display: false } } } }
 });
 
@@ -70,13 +70,13 @@ if (timelineCanvas) new Chart(timelineCanvas, {
     scales: { y: { beginAtZero: true, ticks: { stepSize: 1 }, grid: { color: chartGrid } }, x: { grid: { display: false } } } }
 });
 
-const edaCanvas = document.getElementById("edaModuleChart");
-if (edaCanvas) new Chart(edaCanvas, {
-  type: "bar",
-  data: { labels: ["M001", "M002", "M003", "M004", "M005"], datasets: [
-    { label: "Module score (%)", data: [60, 70, 60, 90, 70], backgroundColor: ["#d98aa3", "#c2416b", "#d98aa3", "#c3911f", "#c2416b"], borderRadius: 7, maxBarThickness: 62 }
-  ] },
-  options: { responsive: true, plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => `${ctx.raw}% (${[12,14,12,18,14][ctx.dataIndex]} / 20 marks)` } } },
-    scales: { y: { beginAtZero: true, max: 100, ticks: { callback: value => value + "%" }, grid: { color: chartGrid } }, x: { grid: { display: false } } } }
-});
+// const edaCanvas = document.getElementById("edaModuleChart");
+// if (edaCanvas) new Chart(edaCanvas, {
+//   type: "bar",
+//   data: { labels: ["M001", "M002", "M003", "M004", "M005"], datasets: [
+//     { label: "Module score (%)", data: [60, 70, 60, 90, 70], backgroundColor: ["#d98aa3", "#c2416b", "#d98aa3", "#c3911f", "#c2416b"], borderRadius: 7, maxBarThickness: 62 }
+//   ] },
+//   options: { responsive: true, plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => `${ctx.raw}% (${[12,14,12,18,14][ctx.dataIndex]} / 20 marks)` } } },
+//     scales: { y: { beginAtZero: true, max: 100, ticks: { callback: value => value + "%" }, grid: { color: chartGrid } }, x: { grid: { display: false } } } }
+// });
 
