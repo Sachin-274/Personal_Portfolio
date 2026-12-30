@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Swechha Mishra's personal portfolio and certificate analytics dashboard.">
+  <title>Sachin Dhurwe | Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home">Sachin <span>Dhurwe</span></a>
+  <div class="header-actions">
+    <button id="themeBtn" class="theme-btn" type="button">Dark Mode</button>
+    <div class="menu" id="menu">
+      <button id="menuBtn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menuPanel"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>Menu</button>
+      <div class="menu-drop"><nav id="menuPanel" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+  </nav></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-photo-wrap"><img class="hero-photo" src="" alt="Professional portrait of Swechha Mishra"><span class="photo-caption">Sachin Dhurwe · Nagpur</span></div>
+  <div class="hero-content">
+    <p class="eyebrow">MCA STUDENT · ASPIRING SOFTWARE & WEB DEVELOPER</p>
+    <h1>Hello, I'm <span>Sachin Dhurwe</span></h1>
+    <p>MCA student and aspiring Software & Web Developer skilled in HTML, CSS, JAVASCRIPT, JAVA, and SQL, with foundational knowledge of the MERN stack. Focused on building responsive web applications and practical software solutions.</p>
+    <div class="hero-actions"><a href="#projects" class="btn">Explore My Work</a><a href="files/CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">View Resume ↗</a><a href="https://github.com/Sachin-274" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a></div>
+  </div>
+</section>
+
+<section id="about">
+  <p class="eyebrow">A LITTLE INTRODUCTION</p><h2>About Me</h2>
+  <p class="section-lead">Hi, I'm Sachin an MCA student and aspiring Software and Web Developer. I work with HTML, CSS, JavaScript, Java, and SQL, and I have foundational knowledge of the MERN stack. I enjoy building clean, responsive web applications and practical software solutions.</p>
+  <h3>Career Objective</h3>
+  <p>To secure an entry-level opportunity in Software or Web Developer where
+    I can apply my technical knowledge and develop professional skills.</p>
+  <p><a class="text-link" href="files/CV.pdf" target="_blank" rel="noopener">Open my complete resume (PDF) ↗</a></p>
+  <div class="info-grid">
+    <div class="info-tile"><small>Name</small><strong>Sachin Dhurwe</strong></div>
+    <div class="info-tile"><small>Education</small><strong>MCA</strong></div>
+    <div class="info-tile"><small>Location</small><strong>Nagpur, Maharashtra</strong></div>
+    <div class="info-tile"><small>Phone</small><strong>9322551672</strong></div>
+    <div class="info-tile"><small>Languages</small><strong>English · Marathi · Hindi</strong></div>
+    <div class="info-tile"><small>Email</small><strong>sachindhurwe2004@gmail.com</strong></div>
+  </div>
+</section>
+
+<section id="education" class="section-muted">
+  <p class="eyebrow">ACADEMIC JOURNEY</p><h2>Education & Performance</h2>
+  <div class="education-list">
+    <article><span>Pursuing</span><div><h3>Master of Computer Applications (MCA)</h3><p>S. B. Jain Institute of Technology, Management & Research, Nagpur</p></div></article>
+    <article><span>2022–2025</span><div><h3>Bachelor of Science (BSc)</h3><p>Taywade College, Koradi</p></div></article>
+  </div>
+  <div class="stat-grid">
+    <article class="stat-card"><span>10th SSC</span><strong>83.60%</strong><div class="mini-track"><i style="width:83.6%"></i></div></article>
+    <article class="stat-card"><span>12th HSC</span><strong>57.83%</strong><div class="mini-track"><i style="width:57.83%"></i></div></article>
+    <article class="stat-card"><span>BCA · SFS</span><strong>64.29%</strong><div class="mini-track"><i style="width:64.39%"></i></div></article>
+    <article class="stat-card"><span>MCA · SBJITMR, Semester 2</span><strong>8.17 CGPA</strong><div class="mini-track"><i style="width:81.7%"></i></div></article>
+  </div>
+  <div class="chart-grid">
+    <article class="chart-card"><h3>Academic Percentage</h3><canvas id="percentageChart" aria-label="Academic percentage bar chart"></canvas></article>
+    <article class="chart-card"><h3>MCA CGPA Snapshot</h3><canvas id="cgpaChart" aria-label="MCA CGPA chart"></canvas><p class="chart-note">Semester 2 CGPA: 8.17. Semester 1 value shown in the earlier portfolio data: 7.55.</p></article>
+  </div>
+</section>
+
+<section id="skills">
+  <p class="eyebrow">WHAT I WORK WITH</p><h2>Technical Skills</h2>
+  <div class="skill-grid">
+    <div class="skill-chip">HTML</div><div class="skill-chip">CSS</div><div class="skill-chip">BOOTSTRAP</div>
+    <div class="skill-chip">JAVASCRIPT</div><div class="skill-chip">JAVA</div><div class="skill-chip">SQL</div><div class="skill-chip">BASIC OF MERN</div>
+  </div>
+</section>
+
+<section id="projects" class="section-muted">
+  <p class="eyebrow">SELECTED WORK</p><h2>My Projects</h2>
+  <div class="project-grid">
+    <article class="project-card"><span class="project-index">01</span><h3>Secure Real-Time Chat Application</h3><p>A real-time chat application with fake-message and suspicious-link detection to help identify potentially harmful messages, scams and phishing attempts.</p><small>Technology · Full-stack development</small><p><a href="https://github.com/msweecha-pixel/My_Project" target="_blank" rel="noopener">View project on GitHub ↗</a></p></article>
+    <article class="project-card"><span class="project-index">02</span><h3>Tic Tac Toe Game</h3><p>A browser game built with HTML, CSS and JavaScript.</p><small>Technology · HTML, CSS, JavaScript</small><p><a href="https://github.com/Sachin-274/Tic-Tac-Toe-Game-using-HTML-CSS-JS" target="_blank" rel="noopener">View project on GitHub ↗</a></p></article>
+    <article class="project-card"><span class="project-index">03</span><h3>Weather App</h3><p>A web weather app that fetches real-time meteorological data from a weather API to display temperature, humidity, wind speed, and multi-day forecasts for any searched or detected location.</p><small>Technology · HTML, CSS, JavaScript</small><p><a href="https://github.com/Sachin-274/Weather-App-using-HTML-CSS-JS" target="_blank" rel="noopener">View project on GitHub ↗</a></p></article>
+  </div>
+  <p class="github-line">GitHub: <a href="https://github.com/Sachin-274" target="_blank" rel="noopener">View My GitHub ↗</a></p>
+</section>
+
+<section id="certificates">
+  <p class="eyebrow">LEARNING · PRACTICE · PARTICIPATION</p>
+  <h2>Certificates & Achievement Analytics</h2>
+  <p class="section-lead">A visual record of the certificates shared for this portfolio. Select any certificate to view its original image or document.</p>
+
+  <div class="certificate-kpis">
+    <article class="kpi-card"><span>Uploaded certificates</span><strong>6</strong><small>6 certificate photos</small></article>
+    <article class="kpi-card"><span>Certificate categories</span><strong>2</strong><small>Training, participation</small></article>
+    <!-- <article class="kpi-card gold-kpi"><span>EDA assessment</span><strong>70%</strong><small>Gold category · FutureSkills Prime / Nasscom</small></article>
+    <article class="kpi-card"><span>Latest issue date</span><strong>04 Dec 2026</strong><small>Exploratory Data Analysis</small></article> -->
+  </div>
+
+  <div class="chart-grid certificate-charts">
+    <article class="chart-card"><h3>Certificates by Category</h3><canvas id="certificateCategoryChart" aria-label="Certificates by category doughnut chart"></canvas><p class="chart-note">Counts are based on the eight uploaded certificate documents.</p></article>
+    <article class="chart-card"><h3>Certificate Timeline</h3><canvas id="certificateTimelineChart" aria-label="Certificates by year bar chart"></canvas><p class="chart-note">Year grouping follows the dates or academic years printed on the certificates.</p></article>
+  </div>
+
+  <!-- <div class="eda-panel">
+    <div class="eda-heading"><div><span class="gold-label">GOLD CATEGORY</span><h3>Exploratory Data Analysis</h3><p>FutureSkills Prime · Nasscom IT-ITeS SSC</p></div><div class="eda-score"><strong>70%</strong><span>Overall score</span></div></div>
+    <div class="eda-progress"><span></span></div>
+    <div class="eda-meta"><span>Issued: 04 December 2026</span><span>Certificate ID: FSP/2026/12/10554797</span></div>
+    <h4>Module-wise assessment performance</h4> -->
+    <!-- <div class="eda-chart-wrap"><canvas id="edaModuleChart" aria-label="Exploratory Data Analysis module score chart"></canvas></div>
+    <div class="module-score-grid">
+      <div><b>M001</b><strong>60%</strong><small>12 / 20 marks</small></div>
+      <div><b>M002</b><strong>70%</strong><small>14 / 20 marks</small></div>
+      <div><b>M003</b><strong>60%</strong><small>12 / 20 marks</small></div>
+      <div class="module-best"><b>M004</b><strong>90%</strong><small>18 / 20 marks · Highest</small></div>
+      <div><b>M005</b><strong>70%</strong><small>14 / 20 marks</small></div>
+    </div> -->
+    <!-- <a class="text-link" href="assets/exploratory_data_analysis_gold.pdf" target="_blank" rel="noopener">View full EDA certificate & score report ↗</a>
+  </div> -->
+
+  <h3 class="subheading">Certificate Gallery</h3>
+  <div class="certificate-grid">
+    <article class="certificate-card"><a class="certificate-image" href="assets/certificate_1.jpg" target="_blank" rel="noopener"><img src="assets/certificate_1.jpg" alt="American India Foundation"></a><div class="certificate-copy"><span class="category-tag tag-training">Course</span><h3>Web development</h3><p><b>American India Foundation</b></p><p></p><small></small></div></article>
+
+    <article class="certificate-card"><a class="certificate-image" href="files/Java.jpg" target="_blank" rel="noopener"><img src="files/Java.jpg" alt="NPTEL"></a><div class="certificate-copy"><span class="category-tag tag-training">Course</span><h3>Programming in Java</h3><p><b>NPTEL</b></p><p>12 week course</p><small>Jan-Apr 2026</small></div></article>
+
+    <article class="certificate-card"><a class="certificate-image" href="files/DBMS.jpg" target="_blank" rel="noopener"><img src="files/DBMS.jpg" alt="NPTEL"></a><div class="certificate-copy"><span class="category-tag tag-training">Course</span><h3>Data Base Management System</b></h3><p><b>NPTEL</b></p><p>8 week course</p><small>Jal-Sep 2026</small></div></article>
+
+    <article class="certificate-card"><a class="certificate-image" href="files/AI.jpg" target="_blank" rel="noopener"><img src="files/AI.jpg" alt="nasscom"></a><div class="certificate-copy"><span class="category-tag tag-participation">Certificate</span><h3>Abode - Essentials of Generative AI Content Creation</h3><p><b>NASSCOM</b></p><p>Online course assesement cleared with 98% overall score and Gold category.</p><small>Issued 29 November 2026</small></div></article>
+
+    <article class="certificate-card"><a class="certificate-image" href="files/EDA.jpg" target="_blank" rel="noopener"><img src="files/EDA.jpg" alt="nasscom"></a><div class="certificate-copy"><span class="category-tag tag-participation">Certificate</span><h3>Exploratory Data Analysis</h3><p><b>NASSCOM</b></p><p>Online course assesement cleared with 84% overall score and Gold category.</p><small>Issued 30 November 2026</small></div></article>
+
+    <article class="certificate-card"><a class="certificate-image" href="" target="_blank" rel="noopener"><img src="" alt="MSCIT"></a><div class="certificate-copy"><span class="category-tag tag-training">Course</span><h3></h3></b></p>Online course assesement cleared with 96% overall score<p></p><small>01 May 2024</small></div></article>
+
+
+  </div>
+
+  <div class="pending-note"><strong>Also listed in the earlier portfolio:</strong> U2U – Artificial Intelligence and NPTEL. Their certificate images/details were not included in the uploaded set, so they are not counted in the eight-document analytics above. Add those documents later to include them in the gallery.</div>
+</section>
+
+<section id="activities" class="section-muted">
+  <p class="eyebrow">BEYOND THE CLASSROOM</p><h2>Achievements & Activities</h2>
+  <div class="activity-grid"><div>Infinia Forum - Sponsership Co-Head</div><div>Forum Installation · Organised and managed</div><div>College Annual Function - Technoutsav</div><div>College induction programme(Batch-2026) · Organised and managed</div></div>
+  <h3 class="subheading">Hobbies & Interests</h3><div class="skill-grid"><div class="skill-chip">Travelling</div><div class="skill-chip">Trekking</div><div class="skill-chip">Playing Cricket & Kabaddi</div><div class="skill-chip">Listening Songs</div></div>
+</section>
+
+<section id="contact">
+  <p class="eyebrow">LET'S CONNECT</p><h2>Contact Me</h2>
+  <div class="contact-panel"><div><p>Interested in opportunities to learn, contribute and grow in the IT sector.</p><p><b>Email</b><br><a href="mailto:sachindhurwe2004@gmail.com">sachindhurwe2004@gmail.com</a></p><p><b>Phone</b><br><a href="tel:+919322551672">+91 9322551672</a></p><p><b>Location</b><br>Nagpur, Maharashtra</p></div><div><a class="btn" href="files/CV.pdf" target="_blank" rel="noopener">View Resume ↗</a><a class="btn" href="https://github.com/Sachin-274" target="_blank" rel="noopener">GitHub Profile ↗</a></div></div>
+</section>
+</main>
+<footer><p>© 2026 Sachin Dhurwe · Personal Portfolio</p></footer>
+<script src="portfolio.js"></script>
+</body>
+</html>
